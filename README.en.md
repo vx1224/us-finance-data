@@ -3,7 +3,7 @@
 [한국어](README.md) | English
 
 US stock listings, interest rates and FX rates as **plain CSV files you can use without installing anything**.
-GitHub Actions updates them after the US market close (22:15 UTC, Mon-Fri).
+GitHub Actions updates them after the US market close (16:20 US Eastern, Mon-Fri).
 **No API key or sign-up is needed to use the data.**
 
 For Korean data, see [kr-finance-data](https://github.com/vx1224/kr-finance-data).

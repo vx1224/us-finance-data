@@ -2,7 +2,8 @@ name: 데이터 업데이트
 
 on:
   schedule:
-    - cron: "15 22 * * 1-5"   # 미국 동부 17:15(겨울) / 18:15(여름), 한국시간 화~토 07:15
+    - cron: "20 16 * * 1-5"   # 미국 장 마감(16:00)·연준 금리 발표(16:15) 뒤. 한국시간 화~토 06:20 (서머타임 05:20)
+      timezone: "America/New_York"
   workflow_dispatch:          # Actions 탭에서 수동 실행 가능
 
 permissions:
@@ -40,3 +41,13 @@ jobs:
             git commit -m "데이터 업데이트 $(TZ=America/New_York date +%Y-%m-%d)"
             git push
           fi
+
+      # DISCORD_WEBHOOK_URL 시크릿이 없으면 아무것도 보내지 않습니다
+      - name: 실패 알림
+        if: failure()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [ -n "$DISCORD_WEBHOOK_URL" ] || exit 0
+          curl -fsS -H "Content-Type: application/json" -d "{\"content\": \"⚠️ **${GITHUB_REPOSITORY#*/} 업데이트 실패**\\n<$RUN_URL>\"}" "$DISCORD_WEBHOOK_URL"

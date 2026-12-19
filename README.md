@@ -3,7 +3,7 @@
 한국어 | [English](README.en.md)
 
 미국 상장 종목 목록과 금리·환율을 **설치 없이 바로 받아 쓸 수 있는 CSV**로 모아 둔 저장소입니다.
-미국 장 마감 후(한국시간 화~토 07:15) GitHub Actions가 자동으로 업데이트합니다.
+미국 장 마감 후(미국 동부 16:20, 한국시간 화~토 06:20·서머타임 05:20) GitHub Actions가 자동으로 업데이트합니다.
 데이터를 쓰는 데는 **API 키도 가입도 필요 없습니다.**
 
 한국 데이터는 [kr-finance-data](https://github.com/vx1224/kr-finance-data)에 있습니다.
