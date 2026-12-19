@@ -1,0 +1,23 @@
+{
+  "_설명": "수집 대상. source는 H15(금리)·H10(환율)이면 연준 원본의 SERIES_NAME, NYFED이면 뉴욕 연은 API 경로를 code에 적습니다.",
+  "rates": [
+    {"id": "effr",     "name": "연방기금 실효금리",      "source": "H15",   "code": "RIFSPFF_N.D"},
+    {"id": "sofr",     "name": "SOFR",               "source": "NYFED", "code": "secured/sofr"},
+    {"id": "ust_3m",   "name": "미국채 3개월",          "source": "H15",   "code": "RIFLGFCM03_N.B"},
+    {"id": "ust_6m",   "name": "미국채 6개월",          "source": "H15",   "code": "RIFLGFCM06_N.B"},
+    {"id": "ust_1y",   "name": "미국채 1년",            "source": "H15",   "code": "RIFLGFCY01_N.B"},
+    {"id": "ust_2y",   "name": "미국채 2년",            "source": "H15",   "code": "RIFLGFCY02_N.B"},
+    {"id": "ust_5y",   "name": "미국채 5년",            "source": "H15",   "code": "RIFLGFCY05_N.B"},
+    {"id": "ust_10y",  "name": "미국채 10년",           "source": "H15",   "code": "RIFLGFCY10_N.B"},
+    {"id": "ust_30y",  "name": "미국채 30년",           "source": "H15",   "code": "RIFLGFCY30_N.B"},
+    {"id": "tips_5y",  "name": "물가연동국채 5년(실질금리)",  "source": "H15",   "code": "RIFLGFCY05_XII_N.B"},
+    {"id": "tips_10y", "name": "물가연동국채 10년(실질금리)", "source": "H15",   "code": "RIFLGFCY10_XII_N.B"}
+  ],
+  "fx": [
+    {"id": "usd_krw",   "name": "원/달러",              "source": "H10", "code": "RXI_N.B.KO"},
+    {"id": "usd_jpy",   "name": "엔/달러",              "source": "H10", "code": "RXI_N.B.JA"},
+    {"id": "usd_cny",   "name": "위안/달러",             "source": "H10", "code": "RXI_N.B.CH"},
+    {"id": "eur_usd",   "name": "달러/유로",             "source": "H10", "code": "RXI$US_N.B.EU"},
+    {"id": "usd_broad", "name": "달러지수(연준 광의, 명목)", "source": "H10", "code": "JRXWTFB_N.B"}
+  ]
+}
