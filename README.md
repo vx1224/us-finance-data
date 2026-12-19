@@ -4,7 +4,7 @@
 
 미국 상장 종목 목록과 금리·환율을 **설치 없이 바로 받아 쓸 수 있는 CSV**로 모아 둔 저장소입니다.
 미국 장 마감 후(한국시간 화~토 07:15) GitHub Actions가 자동으로 업데이트합니다.
-데이터를 쓰는 데도, 포크해서 직접 돌리는 데도 **API 키가 필요 없습니다.**
+데이터를 쓰는 데는 **API 키도 가입도 필요 없습니다.**
 
 한국 데이터는 [kr-finance-data](https://github.com/vx1224/kr-finance-data)에 있습니다.
 
@@ -65,9 +65,9 @@ SEC_USER_AGENT="이름 이메일" python scripts/fetch_stocks.py
 python scripts/test_parse.py   # 파서 점검
 ```
 
-- SEC는 요청에 연락처를 적도록 요구합니다. GitHub Actions에서는 저장소 주인의 GitHub noreply 주소가 자동으로 들어갑니다.
+- SEC는 요청에 연락처를 적도록 요구합니다. API 키가 아니라 `이름 이메일` 형식의 문자열이며, SEC에만 전송됩니다.
 - 수집 항목은 `scripts/series.json`에서 추가하거나 뺄 수 있습니다.
-- 포크했다면 **Actions** 탭에서 워크플로를 활성화하고 `데이터 업데이트`를 한 번 수동 실행하세요.
+- 포크했다면 **Settings → Secrets and variables → Actions**에 `SEC_USER_AGENT`를 등록하고, **Actions** 탭에서 워크플로를 활성화하고 `데이터 업데이트`를 한 번 수동 실행하세요.
 
 ## 출처와 이용 조건
 

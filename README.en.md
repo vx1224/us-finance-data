@@ -4,7 +4,7 @@
 
 US stock listings, interest rates and FX rates as **plain CSV files you can use without installing anything**.
 GitHub Actions updates them after the US market close (22:15 UTC, Mon-Fri).
-**No API key is needed**, either to use the data or to run a fork.
+**No API key or sign-up is needed to use the data.**
 
 For Korean data, see [kr-finance-data](https://github.com/vx1224/kr-finance-data).
 
@@ -53,9 +53,9 @@ SEC_USER_AGENT="Your Name your@email" python scripts/fetch_stocks.py
 python scripts/test_parse.py   # parser self-check
 ```
 
-- The SEC asks clients to identify themselves with contact details. In GitHub Actions, the repository owner's GitHub noreply address is used automatically.
+- The SEC asks clients to identify themselves. This is not an API key, just a `Name email` string, and it is sent only to the SEC.
 - Add or remove series in `scripts/series.json`.
-- In a fork, enable workflows in the **Actions** tab and run `데이터 업데이트` (Data update) once manually.
+- In a fork, add `SEC_USER_AGENT` under **Settings → Secrets and variables → Actions**, then enable workflows in the **Actions** tab and run `데이터 업데이트` (Data update) once manually.
 
 ## Sources and terms
 
