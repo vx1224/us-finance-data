@@ -1,102 +1,102 @@
 {
-  "updated": "2026-12-19T21:34:59+09:00",
-  "updated_us_eastern": "2026-12-19T07:34:59-05:00",
+  "updated": "2026-12-22T06:57:29+09:00",
+  "updated_us_eastern": "2026-12-21T16:57:29-05:00",
   "series": {
     "effr": {
       "name": "연방기금 실효금리",
       "group": "rates",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "value": "4.14"
     },
     "sofr": {
       "name": "SOFR",
       "group": "rates",
-      "date": "2026-12-17",
-      "value": "4.17"
+      "date": "2026-12-18",
+      "value": "4.18"
     },
     "ust_3m": {
       "name": "미국채 3개월",
       "group": "rates",
-      "date": "2026-12-17",
-      "value": "4.40"
+      "date": "2026-12-18",
+      "value": "4.42"
     },
     "ust_6m": {
       "name": "미국채 6개월",
       "group": "rates",
-      "date": "2026-12-17",
-      "value": "4.60"
+      "date": "2026-12-18",
+      "value": "4.61"
     },
     "ust_1y": {
       "name": "미국채 1년",
       "group": "rates",
-      "date": "2026-12-17",
-      "value": "4.73"
+      "date": "2026-12-18",
+      "value": "4.74"
     },
     "ust_2y": {
       "name": "미국채 2년",
       "group": "rates",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "value": "4.81"
     },
     "ust_5y": {
       "name": "미국채 5년",
       "group": "rates",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "value": "4.82"
     },
     "ust_10y": {
       "name": "미국채 10년",
       "group": "rates",
-      "date": "2026-12-17",
-      "value": "4.99"
+      "date": "2026-12-18",
+      "value": "4.98"
     },
     "ust_30y": {
       "name": "미국채 30년",
       "group": "rates",
-      "date": "2026-12-17",
-      "value": "5.38"
+      "date": "2026-12-18",
+      "value": "5.37"
     },
     "tips_5y": {
       "name": "물가연동국채 5년(실질금리)",
       "group": "rates",
-      "date": "2026-12-17",
-      "value": "2.71"
+      "date": "2026-12-18",
+      "value": "2.69"
     },
     "tips_10y": {
       "name": "물가연동국채 10년(실질금리)",
       "group": "rates",
-      "date": "2026-12-17",
-      "value": "2.86"
+      "date": "2026-12-18",
+      "value": "2.84"
     },
     "usd_krw": {
       "name": "원/달러",
       "group": "fx",
-      "date": "2026-12-11",
-      "value": "1325.2800"
+      "date": "2026-12-18",
+      "value": "1341.0600"
     },
     "usd_jpy": {
       "name": "엔/달러",
       "group": "fx",
-      "date": "2026-12-11",
-      "value": "161.3300"
+      "date": "2026-12-18",
+      "value": "161.6700"
     },
     "usd_cny": {
       "name": "위안/달러",
       "group": "fx",
-      "date": "2026-12-11",
-      "value": "6.6808"
+      "date": "2026-12-18",
+      "value": "6.7030"
     },
     "eur_usd": {
       "name": "달러/유로",
       "group": "fx",
-      "date": "2026-12-11",
-      "value": "1.0790"
+      "date": "2026-12-18",
+      "value": "1.0693"
     },
     "usd_broad": {
       "name": "달러지수(연준 광의, 명목)",
       "group": "fx",
-      "date": "2026-12-11",
-      "value": "125.1602"
+      "date": "2026-12-18",
+      "value": "125.8799"
     }
   }
 }
