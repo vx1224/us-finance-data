@@ -184,7 +184,6 @@ nyse,AFGB,AMERICAN FINANCIAL GROUP INC,0001042046
 nyse,AFGC,AMERICAN FINANCIAL GROUP INC,0001042046
 nyse,AFGD,AMERICAN FINANCIAL GROUP INC,0001042046
 nyse,AFGE,AMERICAN FINANCIAL GROUP INC,0001042046
-nasdaq,AFJK,"Aimei Health Technology Co., Ltd.",0001979005
 nyse,AFL,AFLAC INC,0000004977
 nasdaq,AFRI,Forafric Global PLC,0001903870
 nasdaq,AFRIW,Forafric Global PLC,0001903870
@@ -311,8 +310,6 @@ nasdaq,ALGT,Allegiant Travel CO,0001362468
 nyse,ALH,Alliance Laundry Holdings Inc.,0001317685
 nasdaq,ALHC,"Alignment Healthcare, Inc.",0001832466
 nasdaq,ALIS,Goodvision AI Holding Ltd,0002026767
-nasdaq,ALISR,Goodvision AI Holding Ltd,0002026767
-nasdaq,ALISU,Goodvision AI Holding Ltd,0002026767
 nyse,ALIT,"Alight, Inc. / Delaware",0001809104
 nyse,ALK,"ALASKA AIR GROUP, INC.",0000766421
 nasdaq,ALKS,Alkermes plc.,0001520262
@@ -443,7 +440,7 @@ nasdaq,ANTA,Antalpha Platform Holding Co,0002044255
 nasdaq,ANTX,"AN2 Therapeutics, Inc.",0001880438
 nyse,ANVS,"Annovis Bio, Inc.",0001477845
 nyse,AOD,abrdn Total Dynamic Dividend Fund,0001379400
-nasdaq,AOMC,ODYSSEY MARINE EXPLORATION INC,0000798528
+nasdaq,AOMC,American Ocean Minerals Corp,0000798528
 nyse,AOMD,"Angel Oak Mortgage REIT, Inc.",0001766478
 nyse,AOMN,"Angel Oak Mortgage REIT, Inc.",0001766478
 nyse,AOMR,"Angel Oak Mortgage REIT, Inc.",0001766478
@@ -573,9 +570,6 @@ nasdaq,ASMB,"ASSEMBLY BIOSCIENCES, INC.",0001426800
 nasdaq,ASML,ASML HOLDING NV,0000937966
 nasdaq,ASND,Ascendis Pharma A/S,0001612042
 nasdaq,ASO,"Academy Sports & Outdoors, Inc.",0001817358
-nasdaq,ASPC,ASPAC III Acquisition Corp.,0001890361
-nasdaq,ASPCR,ASPAC III Acquisition Corp.,0001890361
-nasdaq,ASPCU,ASPAC III Acquisition Corp.,0001890361
 nasdaq,ASPE,"Aspen Neuroscience, Inc.",0002124080
 nasdaq,ASPI,ASP Isotopes Inc.,0001921865
 nyse,ASPN,ASPEN AEROGELS INC,0001145986
@@ -820,8 +814,6 @@ nyse,BDC,BELDEN INC.,0000913142
 nasdaq,BDCI,BTC Development Corp.,0002042292
 nasdaq,BDCIU,BTC Development Corp.,0002042292
 nasdaq,BDCIW,BTC Development Corp.,0002042292
-nyse,BDCX,UBS AG,0001114446
-nyse,BDCZ,UBS AG,0001114446
 nyse,BDJ,BlackRock Enhanced Equity Dividend Trust,0001332283
 nyse,BDL,FLANIGANS ENTERPRISES INC,0000012040
 nasdaq,BDMD,Baird Medical Investment Holdings Ltd,0001982444
@@ -1370,7 +1362,6 @@ nasdaq,CDZIP,CADIZ INC,0000727273
 nyse,CE,Celanese Corp,0001306830
 nyse,CEE,"CENTRAL & EASTERN EUROPE FUND, INC.",0000860489
 nyse,CEF,Sprott Physical Gold & Silver Trust,0001726122
-nyse,CEFD,UBS AG,0001114446
 nasdaq,CEG,Constellation Energy Corp,0001868275
 nasdaq,CELC,Celcuity Inc.,0001603454
 nyse,CELG-RI,BRISTOL MYERS SQUIBB CO,0000014272
@@ -3223,7 +3214,6 @@ nyse,HIX,WESTERN ASSET HIGH INCOME FUND II INC.,0001058239
 nyse,HKD,AMTD Digital Inc.,0001809691
 nasdaq,HKPD,"Cellyan Biotechnology Co., Ltd",0002007702
 nyse,HL,HECLA MINING CO/DE/,0000719413
-nyse,HL-PB,HECLA MINING CO/DE/,0000719413
 nyse,HLF,HERBALIFE LTD.,0001180262
 nyse,HLI,"HOULIHAN LOKEY, INC.",0001302215
 nyse,HLIO,"HELIOS TECHNOLOGIES, INC.",0001024795
@@ -3428,7 +3418,6 @@ nasdaq,IEP,ICAHN ENTERPRISES L.P.,0000813762
 nasdaq,IESC,"IES Holdings, Inc.",0001048268
 nyse,IEX,IDEX CORP /DE/,0000832101
 nasdaq,IFBD,"Infobird Co., Ltd",0001815566
-nyse,IFED,UBS AG,0001114446
 nyse,IFF,INTERNATIONAL FLAVORS & FRAGRANCES INC,0000051253
 nyse,IFN,"ABERDEEN INDIA FUND, INC.",0000917100
 nasdaq,IFRX,InflaRx N.V.,0001708688
@@ -3645,9 +3634,7 @@ nasdaq,JAGX,"Jaguar Health, Inc.",0001585608
 nasdaq,JAKK,JAKKS PACIFIC INC,0001009829
 nyse,JAN,"Janus Living, Inc.",0002100805
 nasdaq,JANX,"Janux Therapeutics, Inc.",0001817713
-nasdaq,JATT,JATT II Acquisition Corp.,0002112446
 nasdaq,JAZZ,Jazz Pharmaceuticals plc,0001232524
-nasdaq,JBDI,JBDI Holdings Ltd,0001964314
 nyse,JBGS,JBG SMITH Properties,0001689796
 nasdaq,JBHT,HUNT J B TRANSPORT SERVICES INC,0000728535
 nyse,JBI,"Janus International Group, Inc.",0001839839
@@ -3892,7 +3879,6 @@ nasdaq,KYNB,"KYNTRA BIO, INC.",0000921299
 nasdaq,KYTX,"Kyverna Therapeutics, Inc.",0001994702
 nasdaq,KZIA,KAZIA THERAPEUTICS LTD,0001075880
 nyse,L,LOEWS CORP,0000060086
-nasdaq,LAB,"TREELINE BIOSCIENCES, INC.",0001162194
 nasdaq,LABT,Lakewood-Amedex Biotherapeutics Inc.,0002079272
 nyse,LAC,LITHIUM AMERICAS CORP.,0001966983
 nyse,LAD,LITHIA MOTORS INC,0001023128
@@ -4335,6 +4321,8 @@ nyse,MITT,"TPG Mortgage Investment Trust, Inc.",0001514281
 nyse,MITT-PA,"TPG Mortgage Investment Trust, Inc.",0001514281
 nyse,MITT-PB,"TPG Mortgage Investment Trust, Inc.",0001514281
 nyse,MITT-PC,"TPG Mortgage Investment Trust, Inc.",0001514281
+nyse,MITT-PD,"TPG Mortgage Investment Trust, Inc.",0001514281
+nyse,MITT-PE,"TPG Mortgage Investment Trust, Inc.",0001514281
 nyse,MIY,"BLACKROCK MUNIYIELD MICHIGAN QUALITY FUND, INC.",0000890393
 nyse,MKC,MCCORMICK & CO INC,0000063754
 nyse,MKC-V,MCCORMICK & CO INC,0000063754
@@ -4361,7 +4349,6 @@ nasdaq,MLKN,"MILLERKNOLL, INC.",0000066382
 nyse,MLM,MARTIN MARIETTA MATERIALS INC,0000916076
 nyse,MLP,MAUI LAND & PINEAPPLE CO INC,0000063330
 nyse,MLPB,UBS AG,0001114446
-nyse,MLPR,UBS AG,0001114446
 nyse,MLR,MILLER INDUSTRIES INC /TN/,0000924822
 nyse,MLSS,MILESTONE SCIENTIFIC INC.,0000855683
 nasdaq,MLTX,MoonLake Immunotherapeutics,0001821586
@@ -4540,7 +4527,6 @@ nasdaq,MUZEU,Muzero Acquisition Corp,0002093484
 nasdaq,MUZEW,Muzero Acquisition Corp,0002093484
 nasdaq,MVBF,MVB FINANCIAL CORP,0001277902
 nasdaq,MVIS,"MICROVISION, INC.",0000065770
-nyse,MVRL,UBS AG,0001114446
 nasdaq,MVST,"Microvast Holdings, Inc.",0001760689
 nyse,MWA,"Mueller Water Products, Inc.",0001350593
 nasdaq,MWC,"Micware Co., Ltd.",0002083526
@@ -4863,6 +4849,7 @@ nasdaq,NTWK,NETSOL TECHNOLOGIES INC,0001039280
 nasdaq,NTWO,Newbury Street II Acquisition Corp,0002028027
 nasdaq,NTWOU,Newbury Street II Acquisition Corp,0002028027
 nasdaq,NTWOW,Newbury Street II Acquisition Corp,0002028027
+nyse,NTZ,NATUZZI S P A,0000900391
 nyse,NU,Nu Holdings Ltd.,0001691493
 nasdaq,NUAI,"New ERA Energy & Digital, Inc.",0002028336
 nasdaq,NUAIW,"New ERA Energy & Digital, Inc.",0002028336
@@ -5036,9 +5023,7 @@ nyse,OMC,OMNICOM GROUP INC.,0000029989
 nasdaq,OMCL,"OMNICELL, INC.",0000926326
 nasdaq,OMDA,"Omada Health, Inc.",0001611115
 nasdaq,OMER,OMEROS CORP,0001285819
-nasdaq,OMEX,ODYSSEY MARINE EXPLORATION INC,0000798528
 nyse,OMF,"OneMain Holdings, Inc.",0001584207
-nasdaq,OMH,Ohmyswift Ltd,0001944902
 nasdaq,OMSE,OMS Energy Technologies Inc.,0002012219
 nasdaq,OMSW,Ohmyswift Ltd,0001944902
 nasdaq,ON,ON SEMICONDUCTOR CORP,0001097864
@@ -5891,7 +5876,6 @@ nasdaq,RPAY,Repay Holdings Corp,0001720592
 nyse,RPC,"Ridgepost Capital, Inc.",0001841968
 nasdaq,RPD,"Rapid7, Inc.",0001560327
 nasdaq,RPGL,Republic Power Group Ltd,0001912884
-nasdaq,RPID,"RAPID MICRO BIOSYSTEMS, INC.",0001380106
 nyse,RPM,RPM INTERNATIONAL INC/DE/,0000110621
 nasdaq,RPRX,Royalty Pharma plc,0001802768
 nyse,RPT,Rithm Property Trust Inc.,0001614806
@@ -6414,7 +6398,7 @@ nasdaq,SRRK,Scholar Rock Holding Corp,0001727196
 nasdaq,SRTA,"Strata Critical Medical, Inc.",0001779128
 nasdaq,SRTM,Stratum Holdings Corp.,0001879403
 nasdaq,SRTS,"Sensus Healthcare, Inc.",0001494891
-nyse,SRV,NXG Cushing Midstream Energy Fund,0001400897
+nyse,SRV,NXG Cushing Energy Infrastructure Fund,0001400897
 nyse,SRXH,SRX Global Inc.,0001471727
 nasdaq,SRZN,"Surrozen, Inc./DE",0001824893
 nasdaq,SSAC,SPACSphere Acquisition Corp.,0002081300
@@ -6443,7 +6427,6 @@ nasdaq,STBA,S&T BANCORP INC,0000719220
 nyse,STC,STEWART INFORMATION SERVICES CORP,0000094344
 nyse,STDN,"Standard Nuclear, Inc.",0002086716
 nyse,STE,STERIS plc,0001757898
-nyse,STEM,"STEM, INC.",0001758766
 nasdaq,STEP,StepStone Group Inc.,0001796022
 nyse,STEW,"SRH Total Return Fund, Inc.",0000102426
 nasdaq,STEX,Streamex Corp.,0001530766
@@ -6671,7 +6654,6 @@ nyse,TGB,Trekor Metals Ltd,0000878518
 nyse,TGE,Generation Essentials Group,0002053456
 nyse,TGE-WT,Generation Essentials Group,0002053456
 nyse,TGEN,TECOGEN INC.,0001537435
-nasdaq,TGHL,GrowHub Ltd,0002024114
 nyse,TGLS,Tecnoglass Holdings Inc.,0001534675
 nyse,TGS,GAS TRANSPORTER OF THE SOUTH INC,0000931427
 nyse,TGT,TARGET CORP,0000027419
@@ -6944,7 +6926,6 @@ nasdaq,UCAR,U Power Ltd,0001939780
 nyse,UCB,UNITED COMMUNITY BANKS INC,0000857855
 nasdaq,UCFI,CN Healthy Food Tech Group Corp.,0001901203
 nasdaq,UCFIW,CN Healthy Food Tech Group Corp.,0001901203
-nyse,UCIB,UBS AG,0001114446
 nasdaq,UCL,uCloudlink Group Inc.,0001775898
 nyse,UCO,ProShares Trust II,0001415311
 nasdaq,UCTT,"Ultra Clean Holdings, Inc.",0001275014
