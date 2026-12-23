@@ -1,72 +1,72 @@
 {
-  "updated": "2026-12-23T06:57:18+09:00",
-  "updated_us_eastern": "2026-12-22T16:57:18-05:00",
+  "updated": "2026-12-24T06:57:01+09:00",
+  "updated_us_eastern": "2026-12-23T16:57:01-05:00",
   "series": {
     "effr": {
       "name": "연방기금 실효금리",
       "group": "rates",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "value": "4.14"
     },
     "sofr": {
       "name": "SOFR",
       "group": "rates",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "value": "4.17"
     },
     "ust_3m": {
       "name": "미국채 3개월",
       "group": "rates",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "value": "4.45"
     },
     "ust_6m": {
       "name": "미국채 6개월",
       "group": "rates",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "value": "4.65"
     },
     "ust_1y": {
       "name": "미국채 1년",
       "group": "rates",
-      "date": "2026-12-21",
-      "value": "4.76"
+      "date": "2026-12-22",
+      "value": "4.74"
     },
     "ust_2y": {
       "name": "미국채 2년",
       "group": "rates",
-      "date": "2026-12-21",
-      "value": "4.86"
+      "date": "2026-12-22",
+      "value": "4.85"
     },
     "ust_5y": {
       "name": "미국채 5년",
       "group": "rates",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "value": "4.86"
     },
     "ust_10y": {
       "name": "미국채 10년",
       "group": "rates",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "value": "5.02"
     },
     "ust_30y": {
       "name": "미국채 30년",
       "group": "rates",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "value": "5.41"
     },
     "tips_5y": {
       "name": "물가연동국채 5년(실질금리)",
       "group": "rates",
-      "date": "2026-12-21",
-      "value": "2.73"
+      "date": "2026-12-22",
+      "value": "2.70"
     },
     "tips_10y": {
       "name": "물가연동국채 10년(실질금리)",
       "group": "rates",
-      "date": "2026-12-21",
-      "value": "2.87"
+      "date": "2026-12-22",
+      "value": "2.86"
     },
     "usd_krw": {
       "name": "원/달러",
