@@ -28,6 +28,7 @@ nasdaq,AAPL,Apple Inc.,0000320193
 nasdaq,AARD,"Aardvark Therapeutics, Inc.",0001774857
 nasdaq,AASE,Agassi Sports Entertainment Corp.,0000930245
 nyse,AAT,"American Assets Trust, Inc.",0001500217
+nasdaq,AATD,"Serapha Bio, Inc.",0001782303
 nyse,AAUC,Allied Gold Corp,0001993344
 nyse,AB,ALLIANCEBERNSTEIN HOLDING L.P.,0000825313
 nasdaq,ABAT,AMERICAN BATTERY TECHNOLOGY Co,0001576873
@@ -309,7 +310,6 @@ nasdaq,ALGS,"Aligos Therapeutics, Inc.",0001799448
 nasdaq,ALGT,Allegiant Travel CO,0001362468
 nyse,ALH,Alliance Laundry Holdings Inc.,0001317685
 nasdaq,ALHC,"Alignment Healthcare, Inc.",0001832466
-nasdaq,ALIS,Goodvision AI Holding Ltd,0002026767
 nyse,ALIT,"Alight, Inc. / Delaware",0001809104
 nyse,ALK,"ALASKA AIR GROUP, INC.",0000766421
 nasdaq,ALKS,Alkermes plc.,0001520262
@@ -699,7 +699,6 @@ nyse,AXTA,Axalta Coating Systems Ltd.,0001616862
 nasdaq,AXTI,AXT INC,0001051627
 nasdaq,AYA,Aya Gold & Silver Inc.,0001826836
 nyse,AYI,ACUITY INC. (DE),0001144215
-nasdaq,AYTU,"AYTU BIOPHARMA, INC",0001385818
 nasdaq,AZ,A2Z CUST2MATE SOLUTIONS CORP.,0001866030
 nasdaq,AZI,Autozi Internet Technology (Global) Ltd.,0001959726
 nasdaq,AZIO,"AZIO AI HOLDINGS, INC.",0001563568
@@ -783,9 +782,9 @@ nyse,BCAT,BlackRock Capital Allocation Term Trust,0001809541
 nasdaq,BCAX,Bicara Therapeutics Inc.,0002023658
 nasdaq,BCBP,BCB BANCORP INC,0001228454
 nyse,BCC,BOISE CASCADE Co,0001328581
-nasdaq,BCCQ,Bleichroeder Acquisition Corp. III,0002128045
-nasdaq,BCCQU,Bleichroeder Acquisition Corp. III,0002128045
-nasdaq,BCCQW,Bleichroeder Acquisition Corp. III,0002128045
+nasdaq,BCCQ,Inflection Point Mach X Bleichroeder Corp.,0002128045
+nasdaq,BCCQU,Inflection Point Mach X Bleichroeder Corp.,0002128045
+nasdaq,BCCQW,Inflection Point Mach X Bleichroeder Corp.,0002128045
 nasdaq,BCDA,"BioCardia, Inc.",0000925741
 nyse,BCE,BCE INC,0000718940
 nasdaq,BCG,"Binah Capital Group, Inc.",0001953984
@@ -841,9 +840,10 @@ nasdaq,BELFB,BEL FUSE INC /NJ,0000729580
 nyse,BEN,FRANKLIN TEMPLETON INC,0000038777
 nasdaq,BENF,Beneficient,0001775734
 nasdaq,BENFW,Beneficient,0001775734
-nyse,BEP,Brookfield Renewable Partners L.P.,0001533232
+nyse,BEP,Brookfield Renewable Partners Inc.,0002154631
 nyse,BEP-PA,Brookfield Renewable Partners L.P.,0001533232
 nyse,BEPC,Brookfield Renewable Corp,0001791863
+nyse,BEPF-PA,Brookfield Renewable Partners L.P.,0001533232
 nyse,BEPH,Brookfield Renewable Partners L.P.,0001533232
 nyse,BEPI,Brookfield Renewable Partners L.P.,0001533232
 nyse,BEPJ,Brookfield Renewable Partners L.P.,0001533232
@@ -1050,7 +1050,7 @@ nyse,BOH-PA,BANK OF HAWAII CORP,0000046195
 nyse,BOH-PB,BANK OF HAWAII CORP,0000046195
 nyse,BOIL,ProShares Trust II,0001415311
 nasdaq,BOKF,BOK FINANCIAL CORP,0000875357
-nasdaq,BOLD,"Boundless Bio, Inc.",0001782303
+nasdaq,BOLD,"Serapha Bio, Inc.",0001782303
 nasdaq,BOLT,"Bolt Biotherapeutics, Inc.",0001641281
 nasdaq,BON,Bon Natural Life Ltd,0001816815
 nasdaq,BOOM,DMC Global Inc.,0000034067
@@ -2034,7 +2034,6 @@ nasdaq,DRH,DiamondRock Hospitality Co,0001298946
 nyse,DRI,DARDEN RESTAURANTS INC,0000940944
 nasdaq,DRIO,DarioHealth Corp.,0001533998
 nasdaq,DRK,DarkHorse Technologies Inc.,0001591956
-nasdaq,DRMA,"Dermata Therapeutics, Inc.",0001853816
 nasdaq,DRS,"Leonardo DRS, Inc.",0001833756
 nasdaq,DRTS,Alpha Tau Medical Ltd.,0001871321
 nasdaq,DRTSW,Alpha Tau Medical Ltd.,0001871321
@@ -2238,6 +2237,7 @@ nyse,ENB,ENBRIDGE INC,0000895728
 nasdaq,ENGN,enGene Therapeutics Inc.,0001980845
 nasdaq,ENGNW,enGene Therapeutics Inc.,0001980845
 nasdaq,ENGS,Energys Group Ltd,0001971828
+nasdaq,ENGY,"Expion Energy, Inc.",0001894954
 nyse,ENHA,Enhanced Group Inc.,0001956439
 nyse,ENIC,Enel Chile S.A.,0001659939
 nyse,ENJ,"ENTERGY NEW ORLEANS, LLC",0000071508
@@ -2726,7 +2726,6 @@ nyse,FUBO,FuboTV Inc.,0001484769
 nasdaq,FUFU,Bitfufu Inc.,0001921158
 nasdaq,FUFUW,Bitfufu Inc.,0001921158
 nyse,FUL,FULLER H B CO,0000039368
-nasdaq,FULC,"Fulcrum Therapeutics, Inc.",0001680581
 nasdaq,FULT,FULTON FINANCIAL CORP,0000700564
 nasdaq,FULTP,FULTON FINANCIAL CORP,0000700564
 nyse,FUN,Six Flags Entertainment Corporation/NEW,0001999001
@@ -3529,7 +3528,6 @@ nyse,INTT,INTEST CORP,0001036262
 nasdaq,INTU,INTUIT INC.,0000896878
 nasdaq,INTZ,INTRUSION INC,0000736012
 nyse,INUV,"Inuvo, Inc.",0000829323
-nasdaq,INV,"Innventure, Inc.",0002001557
 nasdaq,INVA,"Innoviva, Inc.",0001080014
 nasdaq,INVE,"INVE Technologies, Inc.",0001036044
 nyse,INVH,Invitation Homes Inc.,0001687229
@@ -3563,6 +3561,9 @@ nasdaq,IPVVW,"InterPrivate Investment Partners V, Inc.",0002105274
 nasdaq,IPW,iPower Inc.,0001830072
 nasdaq,IPWR,Ideal Power Inc.,0001507957
 nasdaq,IPX,IPERIONX Ltd,0001898601
+nasdaq,IPXX,"USA Rare Earth, Inc.",0001970622
+nasdaq,IPXXU,Inflection Point Mach X Bleichroeder Corp.,0002128045
+nasdaq,IPXXW,Inflection Point Mach X Bleichroeder Corp.,0002128045
 nasdaq,IQ,"iQIYI, Inc.",0001722608
 nyse,IQI,Invesco Quality Municipal Income Trust,0000885125
 nasdaq,IQMX,IQM Quantum Computers Oyj,0002113060
@@ -3574,7 +3575,6 @@ nyse,IRAB,Iris Acquisition Corp II,0002077785
 nyse,IRAB-UN,Iris Acquisition Corp II,0002077785
 nyse,IRAB-WT,Iris Acquisition Corp II,0002077785
 nasdaq,IRD,"Opus Genetics, Inc.",0001228627
-nasdaq,IRDM,Iridium Communications Inc.,0001418819
 nasdaq,IREN,IREN Ltd,0001878848
 nasdaq,IRHO,Iron Horse Acquisition II Corp.,0002051985
 nasdaq,IRHOR,Iron Horse Acquisition II Corp.,0002051985
@@ -3628,7 +3628,6 @@ nasdaq,IZEA,"IZEA Worldwide, Inc.",0001495231
 nasdaq,IZM,ICZOOM Group Inc.,0001854572
 nyse,J,JACOBS SOLUTIONS INC.,0000052988
 nasdaq,JACK,JACK IN THE BOX INC,0000807882
-nyse,JACS,Jackson Acquisition Co II,0002039058
 nyse,JAGU,Jaguar Uranium Corp.,0002039273
 nasdaq,JAGX,"Jaguar Health, Inc.",0001585608
 nasdaq,JAKK,JAKKS PACIFIC INC,0001009829
@@ -3752,7 +3751,6 @@ nyse,KEP,KOREA ELECTRIC POWER CORP,0000887225
 nasdaq,KEQU,KEWAUNEE SCIENTIFIC CORP /DE/,0000055529
 nyse,KEX,KIRBY CORP,0000056047
 nyse,KEY,KEYCORP /NEW/,0000091576
-nyse,KEY-PI,KEYCORP /NEW/,0000091576
 nyse,KEY-PJ,KEYCORP /NEW/,0000091576
 nyse,KEY-PK,KEYCORP /NEW/,0000091576
 nyse,KEY-PL,KEYCORP /NEW/,0000091576
@@ -3827,9 +3825,6 @@ nyse,KPET-WT,KPET Ultra Paceline Corp,0002095297
 nasdaq,KPLT,"Katapult Holdings, Inc.",0001785424
 nasdaq,KPRX,KIORA PHARMACEUTICALS INC,0001372514
 nyse,KR,KROGER CO,0000056873
-nasdaq,KRAQ,KRAKacquisition Corp,0002082119
-nasdaq,KRAQU,KRAKacquisition Corp,0002082119
-nasdaq,KRAQW,KRAKacquisition Corp,0002082119
 nyse,KRC,KILROY REALTY CORP,0001025996
 nyse,KREF,KKR Real Estate Finance Trust Inc.,0001631596
 nyse,KREF-PA,KKR Real Estate Finance Trust Inc.,0001631596
@@ -3903,7 +3898,6 @@ nasdaq,LATAU,Galata Acquisition Corp. II,0002076427
 nasdaq,LATAW,Galata Acquisition Corp. II,0002076427
 nasdaq,LAUR,"LAUREATE EDUCATION, INC.",0000912766
 nyse,LAW,"CS Disco, Inc.",0001625641
-nasdaq,LAWR,"Robot Consulting Co., Ltd.",0002007599
 nyse,LAZ,"Lazard, Inc.",0001311370
 nyse,LB,LandBridge Corp,0001995807
 nasdaq,LBGJ,Li Bang International Corp Inc.,0001896425
@@ -3950,7 +3944,7 @@ nasdaq,LEXX,Lexaria Bioscience Corp.,0001348362
 nasdaq,LFAC,Leapfrog Acquisition Corp,0002084563
 nasdaq,LFACU,Leapfrog Acquisition Corp,0002084563
 nasdaq,LFACW,Leapfrog Acquisition Corp,0002084563
-nasdaq,LFCR,"LIFECORE BIOMEDICAL, INC. \DE\",0001005286
+nasdaq,LFCR,"LIFECORE BIOMEDICAL, INC. DE",0001005286
 nasdaq,LFMD,"LifeMD, Inc.",0000948320
 nasdaq,LFMDP,"LifeMD, Inc.",0000948320
 nasdaq,LFS,"LEIFRAS Co., Ltd.",0002030277
@@ -4513,6 +4507,7 @@ nyse,MTUS,Metallus Inc.,0001598428
 nasdaq,MTVA,MetaVia Inc.,0001638287
 nyse,MTW,MANITOWOC CO INC,0000061986
 nyse,MTX,MINERALS TECHNOLOGIES INC,0000891014
+nasdaq,MTXL,"Pulmatrix, Inc.",0001574235
 nyse,MTZ,MASTEC INC,0000015615
 nasdaq,MU,MICRON TECHNOLOGY INC,0000723125
 nyse,MUA,"BLACKROCK MUNIASSETS FUND, INC.",0000901243
@@ -4916,7 +4911,6 @@ nasdaq,NXPL,NextPlat Corp,0001058307
 nyse,NXRT,"NexPoint Residential Trust, Inc.",0001620393
 nasdaq,NXST,"NEXSTAR MEDIA GROUP, INC.",0001142417
 nasdaq,NXT,Nextpower Inc.,0001852131
-nasdaq,NXTC,"Avere Therapeutics, Inc.",0001661059
 nasdaq,NXTS,Nexentis Technologies Inc.,0001789192
 nasdaq,NXTT,Next Technology Holding Inc.,0001784970
 nasdaq,NYAX,Nayax Ltd.,0001901279
@@ -4932,6 +4926,7 @@ nasdaq,OACCU,Oaktree Acquisition Corp. III Life Sciences,0002029769
 nasdaq,OACCW,Oaktree Acquisition Corp. III Life Sciences,0002029769
 nyse,OAK-PA,"Brookfield Oaktree Holdings, LLC",0001403528
 nyse,OAK-PB,"Brookfield Oaktree Holdings, LLC",0001403528
+nasdaq,OAKH,Oak Hill Bio Inc.,0002118032
 nasdaq,OBA,Oxley Bridge Acquisition Ltd,0002034313
 nasdaq,OBAI,"Our Bond, Inc.",0001756064
 nasdaq,OBAWU,Oxley Bridge Acquisition Ltd,0002034313
@@ -4986,7 +4981,6 @@ nyse,OGEN,ORAGENICS INC,0001174940
 nyse,OGG,Osisko Gold Group Inc.,0001431852
 nasdaq,OGGWZ,Osisko Gold Group Inc.,0001431852
 nasdaq,OGI,ORGANIGRAM GLOBAL INC.,0001620737
-nyse,OGN,Organon & Co.,0001821825
 nyse,OGS,"ONE Gas, Inc.",0001587732
 nasdaq,OHAC,Oceanhawk Acquisition Corp.,0002090787
 nasdaq,OHACR,Oceanhawk Acquisition Corp.,0002090787
@@ -5011,7 +5005,7 @@ nasdaq,OKTA,"Okta, Inc.",0001660134
 nasdaq,OKUR,"OnKure Therapeutics, Inc.",0001637715
 nasdaq,OKYO,OKYO Pharma Ltd,0001849296
 nasdaq,OLB,"OLB GROUP, INC.",0001314196
-nasdaq,OLED,UNIVERSAL DISPLAY CORP PA,0001005284
+nasdaq,OLED,UNIVERSAL DISPLAY CORP \PA\,0001005284
 nasdaq,OLLI,"Ollie's Bargain Outlet Holdings, Inc.",0001639300
 nasdaq,OLMA,"Olema Oncology, Inc.",0001750284
 nyse,OLN,OLIN Corp,0000074303
@@ -5652,7 +5646,7 @@ nyse,RA,Brookfield Real Assets Income Fund Inc.,0001655099
 nyse,RAC,Rithm Acquisition Corp.,0002047497
 nyse,RAC-UN,Rithm Acquisition Corp.,0002047497
 nyse,RAC-WT,Rithm Acquisition Corp.,0002047497
-nasdaq,RACC,Research Alliance Corp III,0002118032
+nasdaq,RACC,Oak Hill Bio Inc.,0002118032
 nasdaq,RACD,Research Alliance Corp IV,0002137777
 nyse,RACE,Ferrari N.V.,0001648416
 nasdaq,RACV,Research Alliance Corp V,0002137779
@@ -5914,7 +5908,6 @@ nyse,RVI,Robinhood Ventures Fund I,0002085091
 nyse,RVII,Robinhood Ventures Fund II,0002131040
 nyse,RVLV,"Revolve Group, Inc.",0001746618
 nasdaq,RVMD,"Revolution Medicines, Inc.",0001628171
-nasdaq,RVMDW,"Revolution Medicines, Inc.",0001628171
 nyse,RVP,RETRACTABLE TECHNOLOGIES INC,0000946563
 nasdaq,RVSB,RIVERVIEW BANCORP INC,0001041368
 nasdaq,RVSN,Rail Vision Ltd.,0001743905
@@ -5927,6 +5920,7 @@ nasdaq,RWAYL,Runway Growth Finance Corp.,0001653384
 nasdaq,RWAYM,Runway Growth Finance Corp.,0001653384
 nyse,RWT,REDWOOD TRUST INC,0000930236
 nyse,RWT-PA,REDWOOD TRUST INC,0000930236
+nyse,RWT-PB,REDWOOD TRUST INC,0000930236
 nyse,RWTN,REDWOOD TRUST INC,0000930236
 nyse,RWTO,REDWOOD TRUST INC,0000930236
 nyse,RWTP,REDWOOD TRUST INC,0000930236
@@ -5941,7 +5935,6 @@ nasdaq,RYAAY,RYANAIR HOLDINGS PLC,0001038683
 nyse,RYAM,RAYONIER ADVANCED MATERIALS INC.,0001597672
 nyse,RYAN,"RYAN SPECIALTY HOLDINGS, INC.",0001849253
 nyse,RYDE,Ryde Group Ltd,0001971115
-nasdaq,RYET,Ruanyun Edai Technology Inc.,0001873454
 nasdaq,RYM,"RYTHM, Inc.",0001800637
 nyse,RYN,RAYONIER INC,0000052827
 nasdaq,RYOJ,"rYojbaba Co., Ltd.",0002012600
@@ -6218,7 +6211,7 @@ nyse,SLF,SUN LIFE FINANCIAL INC,0001097362
 nyse,SLG,SL GREEN REALTY CORP,0001040971
 nyse,SLG-PI,SL GREEN REALTY CORP,0001040971
 nasdaq,SLGB,Smart Logistics Global Ltd,0001987189
-nasdaq,SLGL,Sol-Gel Technologies Ltd.,0001684693
+nasdaq,SLGL,Sol-Gel Therapeutics Ltd,0001684693
 nyse,SLGN,SILGAN HOLDINGS INC,0000849869
 nyse,SLI,STANDARD LITHIUM LTD.,0001537137
 nasdaq,SLM,SLM Corp,0001032033
@@ -6235,7 +6228,7 @@ nasdaq,SLRC,SLR Investment Corp.,0001418076
 nasdaq,SLS,"SELLAS Life Sciences Group, Inc.",0001390478
 nasdaq,SLSN,"SOLESENCE, INC.",0000883107
 nyse,SLSR,Solaris Resources Inc.,0002019103
-nasdaq,SLTE,"Fulcrum Therapeutics, Inc.",0001680581
+nasdaq,SLTE,"Fulcrum Slate Medicines, Inc.",0001680581
 nyse,SLV,iShares Silver Trust,0001330568
 cboe,SLVK,VS Trust,0001793497
 nyse,SLVM,Sylvamo Corp,0001856485
@@ -6292,7 +6285,6 @@ nyse,SNSC,SunScout Holding Ltd,0002101240
 nasdaq,SNT,Senstar Technologies Corp,0001993727
 nasdaq,SNTG,Sentage Holdings Inc.,0001810467
 nasdaq,SNTI,"Senti Biosciences Holdings, Inc.",0001854270
-nyse,SNUS-PH,"Santander Holdings USA, Inc.",0000811830
 nasdaq,SNWV,"SANUWAVE Health, Inc.",0001417663
 nyse,SNX,TD SYNNEX CORP,0001177394
 nasdaq,SNY,Sanofi,0001121404
@@ -6488,9 +6480,9 @@ nasdaq,SUPX,SuperX AI Technology Ltd,0001897087
 nasdaq,SURG,"SurgePays, Inc.",0001392694
 nyse,SUZ,Suzano S.A.,0000909327
 nasdaq,SVA,SINOVAC BIOTECH LTD,0001084201
-nasdaq,SVAQ,Silicon Valley Acquisition Corp.,0002085659
-nasdaq,SVAQU,Silicon Valley Acquisition Corp.,0002085659
-nasdaq,SVAQW,Silicon Valley Acquisition Corp.,0002085659
+nasdaq,SVAQ,"EigenQ Holdings, Inc",0002085659
+nasdaq,SVAQU,"EigenQ Holdings, Inc",0002085659
+nasdaq,SVAQW,"EigenQ Holdings, Inc",0002085659
 nasdaq,SVC,Service Properties Trust,0000945394
 nasdaq,SVCC,Stellar V Capital Corp. (Cayman Islands),0002033593
 nasdaq,SVCCU,Stellar V Capital Corp. (Cayman Islands),0002033593
@@ -6723,7 +6715,6 @@ nyse,TMO,THERMO FISHER SCIENTIFIC INC.,0000097745
 nyse,TMP,TOMPKINS FINANCIAL CORP,0001005817
 nyse,TMQ,Trilogy Metals Inc.,0001543418
 nasdaq,TMS,Teamshares Inc,0002048951
-nasdaq,TMSWW,Teamshares Inc,0002048951
 nasdaq,TMTS,Spartacus Acquisition Corp. II,0002097364
 nasdaq,TMTSU,Spartacus Acquisition Corp. II,0002097364
 nasdaq,TMTSW,Spartacus Acquisition Corp. II,0002097364
@@ -7291,7 +7282,6 @@ nasdaq,WGS,GeneDx Holdings Corp.,0001818331
 nyse,WH,"WYNDHAM HOTELS & RESORTS, INC.",0001722684
 nyse,WHD,"Cactus, Inc.",0001699136
 nasdaq,WHF,"WhiteHorse Finance, Inc.",0001552198
-nasdaq,WHFCL,"WhiteHorse Finance, Inc.",0001552198
 nyse,WHG,WESTWOOD HOLDINGS GROUP INC,0001165002
 nyse,WHK,WhiteHawk Minerals Corp.,0001921603
 nasdaq,WHLR,"Wheeler Real Estate Investment Trust, Inc.",0001527541
