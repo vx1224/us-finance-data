@@ -369,6 +369,7 @@ nyse,AMBO,Ambow Education Holding Ltd.,0001494558
 nyse,AMBP,Ardagh Metal Packaging S.A.,0001845097
 nyse,AMBQ,"Ambiq Micro, Inc.",0001500412
 nasdaq,AMBR,Amber International Holding Ltd,0001697818
+nasdaq,AMBX,"Werewolf Therapeutics, Inc.",0001785530
 nyse,AMC,"AMC ENTERTAINMENT HOLDINGS, INC.",0001411579
 nasdaq,AMCI,AMC Robotics Corp,0001937891
 nyse,AMCR,Amcor plc,0001748790
@@ -396,7 +397,7 @@ nyse,AMPX-WT,"Amprius Technologies, Inc.",0001899287
 nyse,AMPY,Amplify Energy Corp.,0001533924
 nyse,AMR,"Alpha Metallurgical Resources, Inc.",0001704715
 nyse,AMRC,"Ameresco, Inc.",0001488139
-nasdaq,AMRN,AMARIN CORP PLCUK,0000897448
+nasdaq,AMRN,AMARIN CORP PLC\UK,0000897448
 nasdaq,AMRO,Amaero Inc.,0002141616
 nasdaq,AMRX,"Amneal Pharmaceuticals, Inc.",0001723128
 nyse,AMRZ,Amrize Ltd,0002035989
@@ -627,7 +628,7 @@ nasdaq,ATRC,"AtriCure, Inc.",0001323885
 nasdaq,ATRO,ASTRONICS CORP,0000008063
 nyse,ATS,ATS Corp /ATS,0001394832
 nasdaq,ATTO,"Attovia Therapeutics, Inc.",0002058707
-nasdaq,ATTT,"Atlas Trinity Tech Co., Ltd.",0001948443
+nasdaq,ATTT,Atlas Trinity Tech Ltd,0001948443
 nasdaq,ATXG,ADDENTAX GROUP CORP.,0001650101
 nasdaq,ATYR,aTYR PHARMA INC,0001339970
 nyse,AU,AngloGold Ashanti PLC,0001973832
@@ -2185,6 +2186,8 @@ nasdaq,EHLD,Euroholdings Ltd.,0002032779
 nasdaq,EHTH,"eHealth, Inc.",0001333493
 nyse,EIC,Eagle Point Income Co,0001754836
 nyse,EIG,"Employers Holdings, Inc.",0001379041
+nasdaq,EIGQ,"EigenQ Holdings, Inc",0002085659
+nasdaq,EIGQW,"EigenQ Holdings, Inc",0002085659
 nyse,EIIA,Eagle Point Institutional Income Fund,0001896036
 nasdaq,EIKN,"Eikon Therapeutics, Inc.",0001861123
 nyse,EIM,Eaton Vance Municipal Bond Fund,0001176984
@@ -2941,6 +2944,7 @@ nasdaq,GLPI,"Gaming & Leisure Properties, Inc.",0001575965
 nyse,GLQ,Clough Global Equity Fund,0001316463
 nasdaq,GLRE,"GREENLIGHT CAPITAL RE, LTD.",0001385613
 nasdaq,GLSI,"Greenwich LifeSciences, Inc.",0001799788
+nasdaq,GLTK,GlobalTech Corp,0001938338
 nyse,GLTR,abrdn Precious Metals Basket ETF Trust,0001483386
 nyse,GLU,GABELLI GLOBAL UTILITY & INCOME TRUST,0001282957
 nyse,GLU-PA,GABELLI GLOBAL UTILITY & INCOME TRUST,0001282957
@@ -6780,7 +6784,6 @@ nasdaq,TRGS,TRG Latin America Acquisitions Corp.,0002098780
 nasdaq,TRGSR,TRG Latin America Acquisitions Corp.,0002098780
 nasdaq,TRGSU,TRG Latin America Acquisitions Corp.,0002098780
 nasdaq,TRI,THOMSON REUTERS CORP /CAN/,0001075124
-nasdaq,TRIB,TRINITY BIOTECH PLC,0000888721
 nyse,TRIN,Trinity Capital Inc.,0001786108
 nasdaq,TRIP,"TripAdvisor, Inc.",0001526520
 nasdaq,TRLN,"TREELINE BIOSCIENCES, INC.",0001162194
