@@ -689,6 +689,7 @@ nyse,AXIL,"Axil Brands, Inc.",0001718500
 nasdaq,AXIN,Axiom Intelligence Acquisition Corp 1,0002057030
 nasdaq,AXINR,Axiom Intelligence Acquisition Corp 1,0002057030
 nasdaq,AXINU,Axiom Intelligence Acquisition Corp 1,0002057030
+nasdaq,AXMVV,"Axiom Solutions International, Inc.",0002130999
 nasdaq,AXNX,Axonex AI Group Ltd,0001998560
 nasdaq,AXON,"AXON ENTERPRISE, INC.",0001069183
 nyse,AXP,AMERICAN EXPRESS CO,0000004962
@@ -2581,6 +2582,7 @@ nyse,FLC,FLAHERTY & CRUMRINE TOTAL RETURN FUND INC,0001245648
 nasdaq,FLD,"Fold Holdings, Inc.",0001889123
 nasdaq,FLDDW,"Fold Holdings, Inc.",0001889123
 nasdaq,FLEX,FLEX LTD.,0000866374
+nasdaq,FLEXV,FLEX LTD.,0000866374
 nyse,FLG,"FLAGSTAR BANK, NATIONAL ASSOCIATION",0000910073
 nyse,FLG-PA,"FLAGSTAR BANK, NATIONAL ASSOCIATION",0000910073
 nyse,FLG-PU,"FLAGSTAR BANK, NATIONAL ASSOCIATION",0000910073
@@ -3304,6 +3306,7 @@ nasdaq,HTFL,"Heartflow, Inc.",0001464521
 nyse,HTGC,"Hercules Capital, Inc.",0001280784
 nyse,HTH,Hilltop Holdings Inc.,0001265131
 nasdaq,HTHT,H World Group Ltd,0001483994
+nasdaq,HTI,High-Trend International Group,0001928948
 nasdaq,HTLD,HEARTLAND EXPRESS INC,0000799233
 nasdaq,HTLM,HomesToLife Ltd,0002023153
 nasdaq,HTO,H2O AMERICA,0000766829
@@ -3565,7 +3568,7 @@ nasdaq,IPVVW,"InterPrivate Investment Partners V, Inc.",0002105274
 nasdaq,IPW,iPower Inc.,0001830072
 nasdaq,IPWR,Ideal Power Inc.,0001507957
 nasdaq,IPX,IPERIONX Ltd,0001898601
-nasdaq,IPXX,"USA Rare Earth, Inc.",0001970622
+nasdaq,IPXX,Inflection Point Mach X Bleichroeder Corp.,0002128045
 nasdaq,IPXXU,Inflection Point Mach X Bleichroeder Corp.,0002128045
 nasdaq,IPXXW,Inflection Point Mach X Bleichroeder Corp.,0002128045
 nasdaq,IQ,"iQIYI, Inc.",0001722608
@@ -3737,6 +3740,7 @@ nasdaq,KBON,Karbon Capital Partners Corp.,0002088749
 nasdaq,KBONU,Karbon Capital Partners Corp.,0002088749
 nasdaq,KBONW,Karbon Capital Partners Corp.,0002088749
 nyse,KBR,"KBR, INC.",0001357615
+nyse,KBR-WI,"KBR, INC.",0001357615
 nasdaq,KBSX,FST Corp.,0002014254
 nasdaq,KC,Kingsoft Cloud Holdings Ltd,0001795589
 nasdaq,KCHV,Kochav Defense Acquisition Corp.,0002053799
@@ -6127,7 +6131,7 @@ nyse,SGHC,Super Group (SGHC) Ltd,0001878057
 nasdaq,SGHT,"Sight Sciences, Inc.",0001531177
 nyse,SGI,SOMNIGROUP INTERNATIONAL INC.,0001206264
 nasdaq,SGLD,Scorpio Gold Corp,0001467093
-nasdaq,SGLY,Singularity Future Technology Ltd.,0001422892
+nasdaq,SGLY,Compower Ltd.,0001422892
 nasdaq,SGML,Sigma Lithium Corp,0001848309
 nasdaq,SGMT,Sagimet Biosciences Inc.,0001400118
 nyse,SGOL,abrdn Gold ETF Trust,0001450923
@@ -6223,7 +6227,6 @@ nasdaq,SLMBP,SLM Corp,0001032033
 nasdaq,SLMT,Solmate Infrastructure PLC,0001939965
 nasdaq,SLN,Silence Therapeutics plc,0001479615
 nyse,SLND,"Southland Holdings, Inc.",0001883814
-nyse,SLND-WT,"Southland Holdings, Inc.",0001883814
 nasdaq,SLNG,"Stabilis Solutions, Inc.",0001043186
 nasdaq,SLNH,"Soluna Holdings, Inc",0000064463
 nasdaq,SLNHP,"Soluna Holdings, Inc",0000064463
@@ -6901,6 +6904,7 @@ nyse,TYG,TORTOISE ENERGY INFRASTRUCTURE CORP,0001268533
 nasdaq,TYGO,"TIGO ENERGY, INC.",0001855447
 nyse,TYL,TYLER TECHNOLOGIES INC,0000860731
 nasdaq,TYRA,"Tyra Biosciences, Inc.",0001863127
+nyse,TZIC-WI,"Trinzic, Inc.",0002101664
 nasdaq,TZOO,TRAVELZOO,0001133311
 nyse,U,Unity Software Inc.,0001810806
 nyse,UA,"Under Armour, Inc.",0001336917
