@@ -369,7 +369,7 @@ nyse,AMBO,Ambow Education Holding Ltd.,0001494558
 nyse,AMBP,Ardagh Metal Packaging S.A.,0001845097
 nyse,AMBQ,"Ambiq Micro, Inc.",0001500412
 nasdaq,AMBR,Amber International Holding Ltd,0001697818
-nasdaq,AMBX,"Werewolf Therapeutics, Inc.",0001785530
+nasdaq,AMBX,"Ambros Therapeutics, Inc.",0001785530
 nyse,AMC,"AMC ENTERTAINMENT HOLDINGS, INC.",0001411579
 nasdaq,AMCI,AMC Robotics Corp,0001937891
 nyse,AMCR,Amcor plc,0001748790
@@ -1436,8 +1436,6 @@ nasdaq,CHI,CALAMOS CONVERTIBLE OPPORTUNITIES & INCOME FUND,0001171471
 nasdaq,CHKP,CHECK POINT SOFTWARE TECHNOLOGIES LTD,0001015922
 nasdaq,CHMG,CHEMUNG FINANCIAL CORP,0000763563
 nyse,CHMI,Cherry Hill Mortgage Investment Corp,0001571776
-nyse,CHMI-PA,Cherry Hill Mortgage Investment Corp,0001571776
-nyse,CHMI-PB,Cherry Hill Mortgage Investment Corp,0001571776
 nasdaq,CHNR,CHINA NATURAL RESOURCES INC,0000793628
 nyse,CHOW,ChowChow Cloud International Holdings Ltd,0002041829
 nasdaq,CHPG,ChampionsGate Acquisition Corp,0002024460
@@ -3258,7 +3256,7 @@ nyse,HOV,HOVNANIAN ENTERPRISES INC,0000357294
 nasdaq,HOVNP,HOVNANIAN ENTERPRISES INC,0000357294
 nasdaq,HOVR,New Horizon Aircraft Ltd.,0001930021
 nasdaq,HOVRW,New Horizon Aircraft Ltd.,0001930021
-nasdaq,HOWL,"Werewolf Therapeutics, Inc.",0001785530
+nasdaq,HOWL,"Ambros Therapeutics, Inc.",0001785530
 nyse,HP,"Helmerich & Payne, Inc.",0000046765
 nasdaq,HPAI,Helport AI Ltd,0002001699
 nasdaq,HPAIW,Helport AI Ltd,0002001699
@@ -3964,7 +3962,7 @@ nasdaq,LFUS,LITTELFUSE INC /DE,0000889331
 nasdaq,LFVN,Lifevantage Corp,0000849146
 nasdaq,LFWD,Lifeward Ltd.,0001607962
 nasdaq,LGCL,Lucas GC Ltd,0001954694
-nyse,LGCY,Legacy Education Inc.,0001836754
+nasdaq,LGCY,Legacy Education Inc.,0001836754
 nasdaq,LGHL,Lion Group Holding Ltd,0001806524
 nyse,LGI,LAZARD GLOBAL TOTAL RETURN & INCOME FUND INC,0001278211
 nasdaq,LGIH,"LGI Homes, Inc.",0001580670
@@ -4336,7 +4334,6 @@ nasdaq,MKLYR,McKinley Acquisition Corp,0002067592
 nasdaq,MKLYU,McKinley Acquisition Corp,0002067592
 nasdaq,MKSI,MKS INC,0001049502
 nasdaq,MKTW,"MARKETWISE, INC.",0001805651
-nasdaq,MKTX,MARKETAXESS HOLDINGS INC,0001278021
 nasdaq,MKZR,"MacKenzie Realty Capital, Inc.",0001550913
 nasdaq,MLAA,Mountain Lake Acquisition Corp. II,0002094265
 nasdaq,MLAAU,Mountain Lake Acquisition Corp. II,0002094265
@@ -4515,7 +4512,7 @@ nyse,MTUS,Metallus Inc.,0001598428
 nasdaq,MTVA,MetaVia Inc.,0001638287
 nyse,MTW,MANITOWOC CO INC,0000061986
 nyse,MTX,MINERALS TECHNOLOGIES INC,0000891014
-nasdaq,MTXL,"Pulmatrix, Inc.",0001574235
+nasdaq,MTXL,"Eos SENOLYTIX, Inc.",0001574235
 nyse,MTZ,MASTEC INC,0000015615
 nasdaq,MU,MICRON TECHNOLOGY INC,0000723125
 nyse,MUA,"BLACKROCK MUNIASSETS FUND, INC.",0000901243
@@ -5570,7 +5567,7 @@ nasdaq,PTRN,Pattern Group Inc.,0001811935
 nyse,PTY,PIMCO CORPORATE & INCOME OPPORTUNITY FUND,0001190935
 nasdaq,PUBM,"PubMatic, Inc.",0001422930
 nyse,PUK,PRUDENTIAL PLC,0001116578
-nasdaq,PULM,"Pulmatrix, Inc.",0001574235
+nasdaq,PULM,"Eos SENOLYTIX, Inc.",0001574235
 nyse,PUMP,ProPetro Holding Corp.,0001680247
 nasdaq,PURR,Hyperliquid Strategies Inc,0002078856
 nasdaq,PUSA,Powerus Corp,0002009312
